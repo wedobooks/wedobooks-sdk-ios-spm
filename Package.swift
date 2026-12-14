@@ -26,8 +26,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "WeDoBooksSDK",
-            url: "https://wdb-ios-spm-844218222632.europe-west1.run.app/WeDoBooksSDK-v1.13.1.xcframework.zip",
-            checksum: "5e17ded93fcd12e7d55e326f7b4eb5151c6ebd4a51fb9515b1807f9eecf972df"
+            url: "https://wdb-ios-spm-844218222632.europe-west1.run.app/WeDoBooksSDK-v1.13.2.xcframework.zip",
+            checksum: "69d760461eb9db67f97ed4fa12c8c1cd1df422c8c003f07d9ab67d3b628c98bc"
         ),
         .binaryTarget(
             name: "ColibrioReader",
